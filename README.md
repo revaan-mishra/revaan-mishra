@@ -1,10 +1,10 @@
 # Hey, I’m Revaan Mishra.
 
-I play guitar, get distracted by side quests, and occasionally turn one into software.
+When I’m learning a song, I want two things I take for granted in games — a way to see how far I’ve come and a checkpoint right before the hard part.
 
 ![Olive keeping a guitar company above the valley at sunset](valley.png)
 
-The sample project in [**PROS**](https://github.com/revaan-mishra/pros-app) is guitar practice. Guitar practice got its own [**codebase**](https://github.com/revaan-mishra/strum-lab).
+[**PROS**](https://github.com/revaan-mishra/pros-app) is my take on the progress bar. [**Strum Lab**](https://github.com/revaan-mishra/strum-lab) is the checkpoint.
 
 **[PROS](https://pros-rpg.web.app/)** is a little RPG for things you do away from a screen. Time spent learning a skill and work you finish bring an illustrated valley back to life. The small white dog is Olive.
 
