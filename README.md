@@ -2,7 +2,7 @@
 
 ### hey, i'm revaan
 
-I do product for enterprise AI at Intellect Design Arena. After work I make things like these.
+I do product for enterprise AI firms. After work I make things like these.
 
 **[Strum Lab](https://revaan-mishra.github.io/strum-lab/play/)** &nbsp;guitar practice for the chord change you keep messing up &nbsp;<sub>[code](https://github.com/revaan-mishra/strum-lab)</sub>
 
